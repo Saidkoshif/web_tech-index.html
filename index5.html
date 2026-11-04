@@ -3,10 +3,278 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sign Up</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Saidkoshif Soliev | Student Portfolio</title>
+  <style>
+    :root {
+      --primary-color: #0056b3;
+      --secondary-color: #2c3e50;
+      --bg-color: #f8f9fa;
+      --card-bg: #ffffff;
+      --border-color: #e0e0e0;
+      --text-color: #333333;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text-color);
+      background-color: var(--bg-color);
+      margin: 0;
+      padding: 20px 40px;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    h1, h2, h3, h4 {
+      color: var(--secondary-color);
+    }
+
+    h1 {
+      color: var(--primary-color);
+      border-bottom: 2px solid var(--primary-color);
+      padding-bottom: 8px;
+    }
+
+    .bio-section {
+      background-color: var(--card-bg);
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+      margin-bottom: 25px;
+    }
+
+    /* Button Styling */
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      margin: 4px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--primary-color);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background-color: #003d80;
+    }
+
+    .btn-download {
+      background-color: #28a745;
+      color: white;
+    }
+
+    .btn-download:hover {
+      background-color: #1e7e34;
+    }
+
+    /* Downloads Grid */
+    .downloads-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin: 20px 0;
+    }
+
+    .download-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .download-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    /* Academic Grades List */
+    .academic-tree {
+      background: var(--card-bg);
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    .academic-tree ol {
+      padding-left: 20px;
+    }
+
+    .academic-tree li {
+      margin-bottom: 10px;
+    }
+
+    /* Custom PlayStation Section */
+    .article-box {
+      background: #f0f4f8;
+      border-left: 5px solid var(--primary-color);
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .article-box h3 {
+      font-weight: normal;
+      font-size: 1rem;
+      color: #003366;
+    }
+
+    .article-box h4 {
+      font-weight: normal;
+      font-size: 0.95rem;
+      color: #8b0000;
+    }
+
+    .image-gallery {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+
+    .image-gallery img {
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+  </style>
 </head>
 <body>
-  <h1>Testing Link</h1>
+
+  <h1>Saidkoshif Soliev</h1>
+
+  <!-- Navigation / Links Section -->
+  <section style="margin: 20px 0;">
+    <h3>Quick Navigation & Tasks</h3>
+    <a href="index2.html" class="btn btn-primary">Task Table (30.09.2026)</a>
+    <a href="index3.html" class="btn btn-primary">Task Table (07.10.2026)</a>
+    <a href="index4.html" class="btn btn-primary">Presentation (07.10.2026)</a>
+    <a href="https://www.ocr.org.uk/images/68532-vocabulary-list-by-topic.pdf" class="btn btn-download" target="_blank">Download Vocabulary PDF</a>
+  </section>
+
+  <!-- Downloads / Resources Section -->
+  <h2>Downloads & Certificates</h2>
+  <div class="downloads-grid">
+    <div class="download-card">
+      <img src="Screenshot 2026-10-14 at 08.59.44.png" alt="Certificate">
+      <h4>Certificate</h4>
+      <a href="Screenshot 2026-10-14 at 08.59.44.png" class="btn btn-download" download>Download Certificate</a>
+    </div>
+
+    <div class="download-card">
+      <img src="Screenshot 2026-10-14 at 09.15.21.png" alt="Presentation Sales Assistant">
+      <h4>Interim PoC Sales Assistant</h4>
+      <a href="Presentation_II_Interim_PoC_Sales_Assistant [Auto-saved].pptx" class="btn btn-download" download>Download PPTX</a>
+    </div>
+
+    <div class="download-card">
+      <img src="Screenshot 2026-10-14 at 09.15.39.png" alt="Grey Business Presentation">
+      <h4>Business Project Presentation</h4>
+      <a href="Grey minimalist business project presentation .pptx" class="btn btn-download" download>Download PPTX</a>
+    </div>
+  </div>
+
+  <!-- Profile & Bio -->
+  <section class="bio-section">
+    <h2>Information Systems Student at RNU University</h2>
+    <p>Hello! My name is Saidkoshif Soliev. I am an Information Systems Bachelor's student at RNU University in Riga, Latvia, currently in my 3rd year of study. Previously, I studied in Germany for over a year, where I gained a lot of valuable knowledge to build upon for my future career.</p>
+  </section>
+
+  <!-- Course Overview & Grades -->
+  <h2>Course Overview & Grades</h2>
+  <div class="academic-tree">
+    <ol>
+      <li>
+        <strong>Web Technology:</strong> Focuses on web technologies and programming languages like HTML.
+      </li>
+      <li>
+        <strong>Blockchain Technologies:</strong> Focuses on web security and decentralized technologies.
+      </li>
+      <li>
+        <strong>Generative Artificial Intelligence Applications:</strong> Focused on practical AI knowledge and applications.
+      </li>
+      <li>
+        <strong>Course Paper 3:</strong> Practical mini-projects submission.
+      </li>
+    </ol>
+
+    <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 20px 0;">
+
+    <h3>Academic Transcripts by Year</h3>
+    <ol>
+      <li>
+        <strong>1st Year</strong>
+        <ol type="a">
+          <li>Business English — 5 (satisfactory) [1 SEM]</li>
+          <li>EK0150 Economics — 5 (satisfactory) [1 SEM]</li>
+          <li>EK0129 Introduction to Entrepreneurship — 4 (almost satisfactory) [1 SEM]</li>
+          <li>HU0236 Legal Regulation of Enterprise Activity — 6 (almost good) [1 SEM]</li>
+          <li>MA0326 Mathematics — 9 (excellent) [1 SEM]</li>
+          <li>HU0282 Philosophy, World Culture and Ethics — 8 (very good) [1 SEM]</li>
+          <li>IN0622 Software — 9 (excellent) [0 SEM]</li>
+          <li>VA0402 Spanish — 9 (excellent)</li>
+        </ol>
+      </li>
+      <li>
+        <strong>2nd Year</strong>
+        <ol type="a">
+          <li>Algorithms and Data Structures — 8 (very good)</li>
+          <li>HU4008 Business Management: Labour Law — 7 (good) [2 SEM]</li>
+          <li>IN0685 Business Research Methods — 7 (good) [2 SEM]</li>
+          <li>SD3401 Course Paper 1 — 10 (with distinction) [2 SEM]</li>
+          <li>HU0237 Environment, Labour and Civil Protection — 9 (excellent) [2 SEM]</li>
+          <li>IN0693 IT Software Project Management — 10 (with distinction) [2 SEM]</li>
+          <li>MA0326 Mathematics — 8 (very good) [2 SEM]</li>
+          <li>ME0708 Project Management</li>
+        </ol>
+      </li>
+      <li>
+        <strong>3rd Year</strong>
+        <ol type="a">
+          <li>Automata Computability and Complexity — 5 (satisfactory)</li>
+          <li>IN4038 Computer Networks Architecture and Operating Systems — 5 (satisfactory) [3 SEM]</li>
+          <li>IN4040 Java Development Fundamentals — not passed [3 SEM]</li>
+          <li>MA0327 Mathematical and Numerical Methods — not passed [3 SEM]</li>
+          <li>IN0679 System and Object-Oriented Programming</li>
+        </ol>
+      </li>
+    </ol>
+  </div>
+
+  <!-- Article Section -->
+  <h2>Featured Article: PlayStation 5 Architecture</h2>
+  
+  <div class="article-box">
+    <h3>The PlayStation 5 (PS5) is a home video game console developed by Sony Interactive Entertainment as the fifth iteration of their PlayStation brand. It was announced as the successor to the PlayStation 4 in April 2019, and was launched in Australia, Japan, New Zealand, North America, and South Korea on November 12, 2020, and worldwide a week later. The PS5 is part of the ninth generation of video game consoles, along with Microsoft's Xbox Series X/S consoles, which were released the same month.</h3>
+    
+    <h3>The base model includes an optical disc drive compatible with Ultra HD Blu-ray discs. The Digital Edition lacks this drive, as a lower-cost model for buying games only through download. The two variants were launched simultaneously. Slimmer hardware revisions of both models replaced the original models on sale in November 2023. A PlayStation 5 Pro model was released on November 7, 2024, featuring a faster GPU, improved ray tracing, and introducing an AI-driven upscaling technology.</h3>
+    
+    <h3>The PlayStation 5's main hardware features include a solid-state drive customized for high-speed data streaming to enable significant improvements in storage performance, a GPU by AMD capable of 4K resolution display at up to 120 frames per second, hardware-accelerated ray tracing for realistic lighting and reflections, and the Tempest Engine for hardware-accelerated 3D audio effects. Other features include the DualSense controller with haptic feedback, backward compatibility with the majority of PlayStation 4 and PlayStation VR games, and the PlayStation VR2 headset.</h3>
+  </div>
+
+  <div class="article-box" style="border-left-color: #d9534f; background: #fff5f5;">
+    <h4>The lead architect of the PlayStation console line, Mark Cerny, implemented a two-year feedback cycle after the launch of the PlayStation 4. This entailed regularly visiting Sony's first-party developers at two-year intervals to find out what concerns they had about Sony's hardware and how it could be improved in console refreshes or for the next generation. This feedback directly influenced the priorities of the development team. During the development of the PlayStation 5, a central challenge revolved around addressing the length of loading times for games. Cerny said several developers, including Epic Games' Tim Sweeney, told him that standard I/O speed of a hard disk drive was now a limiting factor in pushing game development. Slow data rates placed limits on the size of data being loaded into the game, the physical location of data on the storage medium, and the duplication of data across the medium in order to reduce load times. An important goal was to find ways to reduce loading time, particularly in games that stream or dynamically load new game areas as the player moves through the game world.</h4>
+
+    <h4>Jim Ryan, then CEO of Sony Interactive Entertainment, stated that Sony had researched the feasibility of a "low priced, reduced spec" version of the PlayStation 5, like what Microsoft had done with its lower-power counterpart to the Xbox Series X, the Xbox Series S, and concluded that they believed such consoles do not fare well, becoming obsolete too fast.</h4>
+  </div>
+
+  <div class="image-gallery">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Mark_Cerny%2C_Gamelab_2018_%28cropped%29.jpg/1920px-Mark_Cerny%2C_Gamelab_2018_%28cropped%29.jpg" alt="Mark Cerny, chief architect of PlayStation 5" style="width: 250px; height: 320px; object-fit: cover;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Sony_Interactive_Entertainment_headquarters_2020.jpg/1280px-Sony_Interactive_Entertainment_headquarters_2020.jpg" alt="SIE Headquarters" style="width: 250px; height: 320px; object-fit: cover;">
+  </div>
+
+  <div style="margin-top: 15px;">
+    <a href="https://en.wikipedia.org/wiki/PlayStation_5" class="btn btn-primary" target="_blank">PlayStation Official Wiki Page</a>
+  </div>
+
 </body>
 </html>
